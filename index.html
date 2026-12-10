@@ -424,7 +424,9 @@ tr:last-child td { border-bottom: none; }
   <button class="m-btn"         data-idx="13" onclick="selectMonth(13)">Jun/26</button>
   <button class="m-btn"         data-idx="14" onclick="selectMonth(14)">Jul/26</button>
   <button class="m-btn"         data-idx="15" onclick="selectMonth(15)">Ago/26</button>
-  <button class="m-btn active"  data-idx="16" onclick="selectMonth(16)">Set/26</button>
+  <button class="m-btn"         data-idx="16" onclick="selectMonth(16)">Set/26</button>
+  <button class="m-btn"         data-idx="17" onclick="selectMonth(17)">Out/26</button>
+  <button class="m-btn active"  data-idx="18" onclick="selectMonth(18)">Nov/26</button>
 </div>
 
 <div class="tab-nav">
@@ -616,7 +618,7 @@ tr:last-child td { border-bottom: none; }
   <div class="card">
     <div class="card-hdr">
       <div>
-        <div class="card-title">Evolução da Arrecadação — Mai/2025 a Set/2026</div>
+        <div class="card-title">Evolução da Arrecadação — Mai/2025 a Nov/2026</div>
         <div class="card-sub">Boletos pagos (eixo esq.) • Arrecadação em R$ (eixo dir.) • Clique num mês acima para destacar</div>
       </div>
       <div class="legend">
@@ -632,7 +634,7 @@ tr:last-child td { border-bottom: none; }
   <div class="card">
     <div class="card-hdr">
       <div>
-        <div class="card-title">Alavancagem do Programa — Mai/2025 a Set/2026</div>
+        <div class="card-title">Alavancagem do Programa — Mai/2025 a Nov/2026</div>
         <div class="card-sub">Regional Plus — vidas (eixo esq.) • Regional Vida — vidas (eixo dir.) • crescimento desde a reinauguração</div>
       </div>
       <div class="legend">
@@ -688,7 +690,7 @@ tr:last-child td { border-bottom: none; }
     <div class="seg-header" style="margin-bottom:16px;">
       <div>
         <div class="card-title">Novas Adesões ao Plano Plus por Mês</div>
-        <div class="card-sub">Mai/25 → Set/26 · incremento mensal de beneficiários ativos</div>
+        <div class="card-sub">Mai/25 → Nov/26 · incremento mensal de beneficiários ativos</div>
       </div>
     </div>
     <div class="col-chart-outer">
@@ -730,7 +732,7 @@ tr:last-child td { border-bottom: none; }
   <div class="card">
     <div class="card-hdr" style="margin-bottom:14px">
       <div>
-        <div class="card-title">Histórico Completo — Mai/2025 a Set/2026</div>
+        <div class="card-title">Histórico Completo — Mai/2025 a Nov/2026</div>
         <div class="card-sub">15 meses (1 pré-reinauguração + 14 desde Jun/2025)</div>
       </div>
     </div>
@@ -765,7 +767,7 @@ tr:last-child td { border-bottom: none; }
   <div class="exp-toolbar">
     <div>
       <div class="sec-label" style="margin:0 0 3px">Lançamentos de Despesas</div>
-      <div style="font-size:11px;color:var(--text3)" id="despesas-sub-label">Mês selecionado: Set/26</div>
+      <div style="font-size:11px;color:var(--text3)" id="despesas-sub-label">Mês selecionado: Nov/26</div>
     </div>
     <button class="btn-add-toggle" onclick="toggleExpForm()">
       <span id="btn-add-icon">＋</span> Novo Lançamento
@@ -873,7 +875,7 @@ tr:last-child td { border-bottom: none; }
 
   <div style="display:flex;align-items:baseline;gap:12px;margin-bottom:16px;flex-wrap:wrap">
     <div class="sec-label" style="margin:0">Resultado Financeiro</div>
-    <div style="font-size:12px;color:var(--text3)">Mês: <strong id="res-period-label">Set/26</strong></div>
+    <div style="font-size:12px;color:var(--text3)">Mês: <strong id="res-period-label">Nov/26</strong></div>
   </div>
 
   <!-- KPI cards -->
@@ -939,7 +941,7 @@ tr:last-child td { border-bottom: none; }
       <div class="kpi-sub" id="rdet-ano"></div>
     </div>
   </div>
-  <div class="kpi-sub" style="margin:-6px 0 18px">Médias mensais de receitas − despesas lançadas, com variação vs. período anterior de mesmo tamanho. Resultado líquido anual = receitas − despesas dos últimos 12 meses. Mai/25 não tem despesas lançadas (extratos começam em Jun/25).</div>
+  <div class="kpi-sub" style="margin:-6px 0 18px">Médias mensais de receitas − despesas lançadas, com variação vs. período anterior de mesmo tamanho. Resultado líquido anual = receitas − despesas dos últimos 12 meses. Mai/25 não tem despesas lançadas (extratos começam em Jun/25). Out/26 e Nov/26 estão com a entrada lançada e as despesas ainda pendentes — enquanto não forem lançadas, o saldo desses meses (e as médias/resultado anual) ficam superestimados.</div>
 
   <!-- Charts row -->
   <div class="res-charts-row">
@@ -981,7 +983,7 @@ tr:last-child td { border-bottom: none; }
   <div class="card">
     <div class="card-hdr" style="margin-bottom:14px">
       <div>
-        <div class="card-title">Resumo Financeiro Mensal — Mai/2025 a Set/2026</div>
+        <div class="card-title">Resumo Financeiro Mensal — Mai/2025 a Nov/2026</div>
         <div class="card-sub">Receitas, despesas registradas e saldo por período</div>
       </div>
     </div>
@@ -1006,29 +1008,29 @@ tr:last-child td { border-bottom: none; }
 </div><!-- /tab-resultado -->
 
 <footer class="footer">
-  <strong>Regional Vida Plus</strong> — Painel Comercial &nbsp;|&nbsp; Dados: Mai/2025–Set/2026 (17 meses) &nbsp;|&nbsp; Uso exclusivo da coordenação comercial
+  <strong>Regional Vida Plus</strong> — Painel Comercial &nbsp;|&nbsp; Dados: Mai/2025–Nov/2026 (19 meses) &nbsp;|&nbsp; Uso exclusivo da coordenação comercial
 </footer>
 
 <script>
 /* ═══════════════════════════════════════════════════════
-   DATA — 17 meses: Mai/2025 a Set/2026
+   DATA — 19 meses: Mai/2025 a Nov/2026
    ═══════════════════════════════════════════════════════ */
 const DATA = {
   months:     ['Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro',
-               'Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro'],
+               'Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro'],
   monthsShort:['Mai/25','Jun/25','Jul/25','Ago/25','Set/25','Out/25','Nov/25','Dez/25',
-               'Jan/26','Fev/26','Mar/26','Abr/26','Mai/26','Jun/26','Jul/26','Ago/26','Set/26'],
-  anos:       [2025,2025,2025,2025,2025,2025,2025,2025,2026,2026,2026,2026,2026,2026,2026,2026,2026],
+               'Jan/26','Fev/26','Mar/26','Abr/26','Mai/26','Jun/26','Jul/26','Ago/26','Set/26','Out/26','Nov/26'],
+  anos:       [2025,2025,2025,2025,2025,2025,2025,2025,2026,2026,2026,2026,2026,2026,2026,2026,2026,2026,2026],
 
-  boletos:    [797,770,801,773,747,795,731,777,784,768,771,772,767,770,790,749,718],
-  cpfsUnicos: [720,706,725,715,703,732,698,708,713,702,713,714,710,696,718,683,653],
+  boletos:    [797,770,801,773,747,795,731,777,784,768,771,772,767,770,790,749,718,733,736],
+  cpfsUnicos: [720,706,725,715,703,732,698,708,713,702,713,714,710,696,718,683,653,692,683],
   valorBanc:  [155074.63,158999.44,171254.40,163073.45,159374.90,173185.00,164239.05,169338.65,
-               173323.00,171001.95,169275.30,173686.00,172361.00,190472.70,199091.35,185310.20,177285.45],
-  noPrazoPct: [63.6,76.0,72.2,65.7,75.1,70.2,75.2,73.7,62.8,70.7,70.3,71.2,60.8,71.3,69.4,69.4,69.4],
-  emAtrasoPct:[36.4,24.0,27.8,34.3,24.9,29.8,24.8,26.3,37.2,29.3,29.7,28.8,39.2,28.7,30.6,30.6,30.6],
-  mediaAtraso:[16.0,16.5,13.8,11.4,17.8,15.8,19.9,21.7,17.0,19.6,17.8,22.4,15.0,19.2,18.0,18.0,18.0],
-  vidasPlus:  [88,102,127,132,140,148,155,162,164,170,183,193,216,229,251,256,264],
-  vidasBase:  [734,757,768,771,774,780,788,792,796,801,802,814,851,876,886,884,883],
+               173323.00,171001.95,169275.30,173686.00,172361.00,190472.70,199091.35,185310.20,177285.45,187356.60,184405.20],
+  noPrazoPct: [63.6,76.0,72.2,65.7,75.1,70.2,75.2,73.7,62.8,70.7,70.3,71.2,60.8,71.3,69.4,69.4,69.4,63.2,72.7],
+  emAtrasoPct:[36.4,24.0,27.8,34.3,24.9,29.8,24.8,26.3,37.2,29.3,29.7,28.8,39.2,28.7,30.6,30.6,30.6,36.8,27.3],
+  mediaAtraso:[16.0,16.5,13.8,11.4,17.8,15.8,19.9,21.7,17.0,19.6,17.8,22.4,15.0,19.2,18.0,18.0,18.0,14.7,22.4],
+  vidasPlus:  [88,102,127,132,140,148,155,162,164,170,183,193,216,229,251,256,264,264,264],
+  vidasBase:  [734,757,768,771,774,780,788,792,796,801,802,814,851,876,886,884,883,883,883],
 
   planos: {
     labels: ['Apto. Individual','Apto. 2 Pessoas','Enf. 2 Pessoas','Enf. 3 Pessoas','Enf. 4 Pessoas','Enf. Acima 4'],
@@ -1052,7 +1054,7 @@ const DATA = {
   }
 };
 
-let selectedMonth = 16;
+let selectedMonth = 18;
 let planoMonth = 5;
 let faixaMonth = 5;
 
@@ -1783,7 +1785,7 @@ function parseValBRL(str) {
 }
 
 /* month number lookup for each DATA index */
-const MONTH_NUMS = [5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9];
+const MONTH_NUMS = [5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11];
 
 function monthIdxFromDate(dateStr) {
   const parts = dateStr.split('-');
@@ -1847,7 +1849,7 @@ function saveExpense() {
 
   const monthIdx = monthIdxFromDate(date);
   if (monthIdx < 0) {
-    alert('A data informada não corresponde a nenhum mês do histórico (Mai/2025 – Set/2026).\nVerifique e tente novamente.');
+    alert('A data informada não corresponde a nenhum mês do histórico (Mai/2025 – Nov/2026).\nVerifique e tente novamente.');
     return;
   }
 
